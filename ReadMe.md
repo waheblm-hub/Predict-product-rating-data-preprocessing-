@@ -1,19 +1,19 @@
 # Amazon Product Ratings – ML Pipeline Practice
 
-## 🚀 Overview
+## Overview
 Built an **end-to-end ML pipeline** on Amazon product data: cleaning, encoding numeric + text features, training a Linear Regression model, and evaluating it.  
 
 > Label was randomly selected for learning purposes — focus is on **ML workflow**, not prediction accuracy.  
 
 ---
 
-## 🛠 Tools & Libraries
+## Tools & Libraries
 - Python, Pandas, NumPy  
 - Scikit-learn (TF-IDF, train-test split, Linear Regression)   
 
 ---
 
-## 📊 Model & Metrics
+## Model & Metrics
 - Model: Linear Regression  
 - Train-test split: 80/20  
 
